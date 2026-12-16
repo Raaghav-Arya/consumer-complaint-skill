@@ -7,7 +7,7 @@ description: Help file or resume an Indian consumer complaint as a party in pers
 
 ## Start here
 
-Show this roadmap before requesting evidence or installing anything: check deadlines and forum; try NCH where time permits; consider an optional paid lawyer's notice; prepare and notarise papers; upload via e-Jagriti; promptly handle any registry-required physical copies, binding, postal materials and scrutiny; track the case. Explain that filing fees, notary/stamp charges, printing, postage and travel may apply. No outcome or timeframe is guaranteed.
+Show this roadmap before requesting evidence or installing anything: check deadlines and forum; consider a credit card chargeback if applicable; try NCH where time permits; consider an optional paid lawyer's notice; prepare and notarise papers; upload via e-Jagriti; promptly handle any registry-required physical copies, binding, postal materials and scrutiny; track the case. Explain that filing fees, notary/stamp charges, printing, postage and travel may apply. No outcome or timeframe is guaranteed.
 
 Ask whether the user wants an overview, a new complaint, or help with an existing grievance/filing. Start at the relevant stage. Give the next action, blockers and urgent deadlines at each handoff. Prioritise possible expiry, special statutory notice and returned filings over the normal roadmap. For Bengaluru Urban, read [local instructions](references/bengaluru-urban.md) at intake, before estimating costs, printing or notarising. For other benches use the registry questions at the end of that guide, not its local practices. For State/National filings, appeals, merits hearings, enforcement or complex eligibility, offer a focused handoff to a lawyer or the relevant registry.
 

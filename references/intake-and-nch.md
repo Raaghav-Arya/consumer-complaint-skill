@@ -2,7 +2,7 @@
 
 ## Triage before waiting
 
-Ask for only what the current stage needs: transaction and consideration paid; issue and the earliest plausible cause-of-action date; complainant residence/work, transaction location and relevant party locations; evidence and requested remedy; merchant contact, NCH status, settlements, related proceedings and any saved draft or submission. Verify opposite-party names and service addresses when preparing papers. Mark unknowns rather than supplying facts.
+Ask for only what the current stage needs: transaction, consideration paid and payment method; issue and the earliest plausible cause-of-action date; complainant residence/work, transaction location and relevant party locations; evidence and requested remedy; merchant contact, NCH status, settlements, related proceedings and any saved draft or submission. Verify opposite-party names and service addresses when preparing papers. Mark unknowns rather than supplying facts.
 
 ### Check deadlines first
 
@@ -11,6 +11,10 @@ Use the [Act and regulations](sources.md) and preserve evidence of the earliest 
 - **Ordinary limitation (s. 69):** two years from cause of action. List competing dates, what happened on each and supporting records. Do not assume the latest refusal governs or that negotiations, NCH or a notice stop or restart time. If close, uncertain or apparently late, seek urgent legal review and prepare now rather than wait.
 - **Possible delay:** compare each supported trigger and its two-year anniversary with the actual or proposed filing date. Show provisional days late and assumptions; check disputed triggers, exclusions and last-day rules. Prepare a separate request to condone delay where required: state the delay, explain the whole period chronologically, attach dated proof of the reasons, and request acceptance for sufficient cause. Confirm the application category, supporting notarised affidavit and upload slot with the registry. Resolve these before marking ready; an ordinary verifying affidavit alone is not a delay application. Only the Commission decides, and it must record reasons for condoning delay.
 - **Road transport (Carriage by Road Act s. 16):** for loss of or damage to a consignment, check common-carrier status, booking date, precise loss, prior written communications, recipient, date and proof of service immediately. If applicable, written notice of the loss/damage must be **served on the carrier before proceedings and within 180 days of booking**. Do not assume an NCH grievance, ordinary correspondence or proof of sending alone satisfies this. Other losses alone may fall outside this rule (see *Essemm Logistics* in sources). Seek urgent advice on applicability, doubtful service or elapsed time; resolve statutory notice questions before advising direct filing.
+
+### Credit card chargeback
+
+If payment was made by credit card, recommend promptly contacting the card issuer to request a chargeback or transaction dispute. Ask the issuer about eligibility, its applicable deadline, evidence and submission process; preserve transaction records and merchant correspondence. A chargeback is not guaranteed, and pursuing it or NCH must not delay an urgent consumer filing. Track any refund and disclose it when assessing the remaining remedy.
 
 ### Who can file and where?
 
