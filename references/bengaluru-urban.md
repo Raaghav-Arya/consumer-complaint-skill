@@ -1,8 +1,8 @@
 # Bengaluru Urban: Cauvery Bhavan filing
 
-This is local practical guidance for the **main Bengaluru Urban** District Commission, not a national rule. Verify the correct main Urban, Rural or additional commission, office, and directions via the [Karnataka directory](https://kscdrc.karnataka.gov.in/uploads/Dist_1789712462.pdf) and registry. The reported Cauvery Bhavan practice is to bring physical papers promptly after e-filing rather than wait for admission; check the current timing and destination. Prepare for that step before submitting online.
+This is local practical guidance for the **main Bengaluru Urban** District Commission, based on the author's filing experience, not a national rule. Verify the correct main Urban, Rural or additional commission, office, and directions with the registry. The reported Cauvery Bhavan practice is to bring physical papers promptly after e-filing rather than wait for admission; check the current timing and destination. Prepare for that step before submitting online.
 
-The main office was listed at **8th floor, BWSSB Wing, Cauvery Bhavan, K.G. Road, Bengaluru 560009**. Recheck via the [Karnataka commission site](https://kscdrc.karnataka.gov.in/) → district commissions/officers directory → Bengaluru Urban, or the [NCDRC district directory](https://ncdrc.nic.in/districtlist.html). Compare the exact portal entry and confirm allocation, office hours and handover counter with the registry. Don't infer a bench from a postcode or substitute a Rural/additional office.
+The main office was listed at **8th floor, BWSSB Wing, Cauvery Bhavan, K.G. Road, Bengaluru 560009**. Verify the address and compare the exact portal entry; confirm allocation, office hours and handover counter with the registry. Don't infer a bench from a postcode or substitute a Rural/additional office.
 
 ## Prepare before e-filing
 

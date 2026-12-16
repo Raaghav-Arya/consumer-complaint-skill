@@ -2,7 +2,7 @@
 
 An agent skill for navigating an Indian District Consumer Commission complaint in person: NCH, an optional lawyer's notice, drafting, e-Jagriti and registry follow-up. It can be used with Claude Code, OpenCode, Codex, Antigravity, Pi and other compatible agents. The bundled blank forms are Bengaluru Urban adaptations, not government-certified or necessarily appropriate for another commission. Confirm current requirements with the selected registry.
 
-This skill was developed from the author's experience self-filing a complaint with the Bengaluru Urban District Consumer Commission. The author is not a lawyer, and this skill is not legal advice.
+The author's personal filing experience is limited to the Bengaluru Urban District Consumer Commission. Offline practices, including physical copies, binding and service materials, may differ elsewhere; confirm them with the selected commission's registry. The author is not a lawyer, and this skill is not legal advice.
 
 ## Installation
 
@@ -26,4 +26,10 @@ Browser assistance works with your preferred setup, including Playwright, existi
 
 ## Templates and privacy
 
-Use the editable DOCX with a suitable font for long or multilingual filings. The fillable PDF and LaTeX alternatives have fixed space; check text, glyphs and signatures in print preview. Make a private working copy of a file in `templates/`; never fill the packaged originals or put real case files, browser artifacts or credentials in a Git repository. Before distributing these templates publicly, confirm the applicable redistribution and licensing terms.
+The bundled templates were generated from a scan of the form recommended by the Bengaluru Urban District Consumer Commission. For AI-assisted drafting the skill prefers LaTeX and local PDF generation; the editable DOCX and fillable PDF remain available. The LaTeX and PDF forms use fixed space, so longer filings need continuation pages and careful visual checks. Make a private working copy; never fill the packaged originals or put real case files, browser artifacts or credentials in a Git repository.
+
+The bundled `templates/generate_filing_templates.py` generates blank templates for a specified district, city and state. See [drafting guidance](references/drafting.md#generate-a-location-specific-blank) for requirements and an example. Changing the location does not establish that another commission accepts the form; check with its registry.
+
+## License
+
+The skill's original instructions, documentation and generator code are available under the [MIT License](LICENSE). The government-derived forms in `templates/` are excluded from that license; the license does not grant or assert rights over the underlying government material.
