@@ -2,28 +2,14 @@
 
 An agent skill for navigating an Indian District Consumer Commission complaint in person: NCH, an optional lawyer's notice, drafting, e-Jagriti and registry follow-up. It can be used with Claude Code, OpenCode, Codex, Antigravity, Pi and other compatible agents. The bundled blank forms are Bengaluru Urban adaptations, not government-certified or necessarily appropriate for another commission. Confirm current requirements with the selected registry.
 
+This skill was developed from the author's experience self-filing a complaint with the Bengaluru Urban District Consumer Commission. The author is not a lawyer, and this skill is not legal advice.
+
 ## Installation
 
-With Node.js 22.20 or later, install directly from GitHub. Replace `opencode` with your agent ID from the table below. Check for an existing `consumer-complaint-india` installation first: agents may share a directory and installation may overwrite files.
+With Node.js 22.20 or later, install directly from GitHub. Replace `opencode` with your agent ID from the supported agents list linked below. Check for an existing `consumer-complaint-india` installation first: agents may share a directory and installation may overwrite files.
 
 ```sh
-npx skills install Raaghav-Arya/consumer-complaint-skill --agent opencode --global
-```
-
-If you already have a local copy, run the command for your agent from the **repository root**:
-
-| Agent | Install for your user |
-| --- | --- |
-| Claude Code | `npx skills install "$PWD" --agent claude-code --global` |
-| OpenCode | `npx skills install "$PWD" --agent opencode --global` |
-| Codex | `npx skills install "$PWD" --agent codex --global` |
-| Antigravity | `npx skills install "$PWD" --agent antigravity --global` |
-| Pi | `npx skills install "$PWD" --agent pi --global` |
-
-The source argument (`"$PWD"`) is required: `npx skills install` without a source restores a project's existing `skills-lock.json` instead. For a project-only installation, run from the **target project**. For example, with this repository in a sibling folder, substitute your agent ID as needed:
-
-```sh
-npx skills install ../consumer-complaint-skill --agent claude-code --project
+npx skills add Raaghav-Arya/consumer-complaint-skill --agent opencode --global
 ```
 
 See the [Skills CLI documentation](https://github.com/vercel-labs/skills#readme) and its [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
