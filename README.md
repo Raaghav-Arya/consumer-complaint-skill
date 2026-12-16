@@ -26,7 +26,7 @@ Browser assistance works with your preferred setup, including Playwright, existi
 
 ## Templates and privacy
 
-The bundled templates were generated from a scan of the form recommended by the Bengaluru Urban District Consumer Commission. For AI-assisted drafting the skill prefers LaTeX and local PDF generation; the editable DOCX and fillable PDF remain available. The LaTeX and PDF forms use fixed space, so longer filings need continuation pages and careful visual checks. Make a private working copy; never fill the packaged originals or put real case files, browser artifacts or credentials in a Git repository.
+The bundled templates were generated from a scan of the form recommended by the Bengaluru Urban District Consumer Commission. The [guided filing reference](templates/filing-guide-reference.pdf) explains the fields and prompts and is a necessary companion to the blank forms; do not file the reference itself. For AI-assisted drafting the skill prefers LaTeX and local PDF generation; the editable DOCX and fillable PDF remain available. The LaTeX and PDF forms use fixed space, so longer filings need continuation pages and careful visual checks. Make a private working copy; never fill the packaged originals or put real case files, browser artifacts or credentials in a Git repository.
 
 The bundled `templates/generate_filing_templates.py` generates blank templates for a specified district, city and state. See [drafting guidance](references/drafting.md#generate-a-location-specific-blank) for requirements and an example. Changing the location does not establish that another commission accepts the form; check with its registry.
 
